@@ -1,0 +1,3 @@
+Linux Installation
+	Start -> cmd -> Right click -> Run as Administrator
+wsl --install -d Ubuntu
